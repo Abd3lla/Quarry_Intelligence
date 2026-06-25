@@ -1,0 +1,65 @@
+{
+  "description": "Small, real-world quarry regression set. Coordinates and expectations are backed by public pages referenced in README.md.",
+  "test_cases": [
+    {
+      "id": "whatley_quarry",
+      "input": {"latitude": 51.2294, "longitude": -2.3977, "radius_km": 1},
+      "expected_sites": [
+        {
+          "expected_name": "Whatley Quarry",
+          "expected_status": "Active",
+          "expected_materials": ["limestone"],
+          "min_name_score": 80
+        }
+      ]
+    },
+    {
+      "id": "tytherington_quarry",
+      "input": {"latitude": 51.5962, "longitude": -2.4932, "radius_km": 1},
+      "expected_sites": [
+        {
+          "expected_name": "Tytherington Quarry",
+          "expected_status": "Active",
+          "expected_materials": ["limestone"],
+          "min_name_score": 80
+        }
+      ]
+    },
+    {
+      "id": "horton_quarry",
+      "input": {"latitude": 54.1439, "longitude": -2.3132, "radius_km": 1},
+      "expected_sites": [
+        {
+          "expected_name": "Horton Quarry",
+          "expected_status": "Active",
+          "expected_materials": ["limestone"],
+          "min_name_score": 80
+        }
+      ]
+    },
+    {
+      "id": "pikeview_quarry",
+      "input": {"latitude": 38.9342, "longitude": -104.8886, "radius_km": 1},
+      "expected_sites": [
+        {
+          "expected_name": "Pikeview Quarry",
+          "expected_status": "Inactive",
+          "expected_materials": ["limestone"],
+          "min_name_score": 80
+        }
+      ]
+    },
+    {
+      "id": "glensanda_superquarry",
+      "input": {"latitude": 56.563, "longitude": -5.543, "radius_km": 3},
+      "expected_sites": [
+        {
+          "expected_name": "Glensanda Super Quarry",
+          "expected_status": "Active",
+          "expected_materials": ["granite"],
+          "min_name_score": 70
+        }
+      ]
+    }
+  ]
+}
